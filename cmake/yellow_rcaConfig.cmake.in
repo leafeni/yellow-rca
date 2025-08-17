@@ -1,0 +1,4 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/yellow_rcaTargets.cmake")
+check_required_components(yellow_rca)
